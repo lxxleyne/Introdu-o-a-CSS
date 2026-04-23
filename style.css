@@ -1,0 +1,29 @@
+#na{
+    color: rgb(255, 174, 0);
+    text-align: center;
+}
+#cabeça{
+    color:rgb(255, 174, 0);
+    background-color: cyan;
+    text-align: center;
+}
+
+body{
+    background-color: black;
+    font-size: 20px;
+}
+
+#yellow{
+    color: rgb(255, 174, 0);
+}
+
+.purple{
+    color: rgb(70, 12, 179);
+}
+
+.dark{
+    color: rgb(155, 47, 255);
+}
+h1{
+    text-align: center;
+}
